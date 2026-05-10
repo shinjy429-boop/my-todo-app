@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/jaeyoung.NHR/OneDrive - 주식회사 엔에이치알/바탕 화면/AI파운더스/**)",
+      "Bash(npx create-next-app@latest my-todo-app --typescript --tailwind --app --no-src-dir --import-alias \"@/*\" --use-npm)"
+    ]
+  }
+}
